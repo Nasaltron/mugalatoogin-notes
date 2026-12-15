@@ -1,0 +1,2 @@
+# mugalatoogin-notes
+research notes
